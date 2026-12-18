@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>M. Ali Abbas – BSAI @ UMT | Building Smart AI & ML Solutions</title>
+<meta name="claude:search" content="Portfolio of M. Ali Abbas, a BS Artificial Intelligence student at UMT Lahore. Dark page with a starfield, a floating 3D stack of glowing orange and pink layers, a typing headline, a skills ticker, a learning roadmap, a project card and a chat assistant that answers questions about him.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a0d;--ink:#f8f3ec;--mute:#cfc6bb;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.16);--g1:#ff7a45;--g2:#ffc24d;--g3:#ff4f81;--btnInk:#1a0f08;--star:255,236,215;--sh:rgba(0,0,0,.85);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fbf6f0;--ink:#1c1410;--mute:#54453b;--card:rgba(255,255,255,.75);--line:rgba(60,30,10,.2);--g1:#d9501a;--g2:#d98a0c;--g3:#c92a62;--star:140,90,50;--sh:rgba(255,255,255,.95)}}
+:root[data-theme="dark"]{--bg:#0b0a0d;--ink:#f8f3ec;--mute:#cfc6bb;--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.16);--g1:#ff7a45;--g2:#ffc24d;--g3:#ff4f81;--star:255,236,215;--sh:rgba(0,0,0,.85)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)}
+body{margin:0;background:radial-gradient(90% 60% at 80% 8%,color-mix(in srgb,var(--g1) 16%,transparent),transparent 70%) fixed,var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Instrument Sans",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:70}
+h1,h2,h3{font-family:Syne,"Segoe UI",sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(1.9rem,5vw,2.8rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--g2);outline-offset:3px;border-radius:8px}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer,header{position:relative;z-index:1}
+main p,main h1,main h2,main h3{text-shadow:0 1px 3px var(--sh),0 0 16px var(--sh)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.4rem}
+.grad{background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none!important}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(10px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:4rem}
+.logo{font-family:Syne,sans-serif;font-weight:800;letter-spacing:.06em;text-decoration:none;font-size:.95rem;color:var(--g1);white-space:nowrap}
+.nav ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0}
+.nav a.l{text-decoration:none;color:var(--mute);font-weight:500;font-size:.95rem;padding:.4rem 0}
+.nav a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.6rem;border-radius:999px;font:600 1rem "Instrument Sans",sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;text-shadow:none!important}
+.btn.p{background:linear-gradient(90deg,var(--g1),var(--g2));color:var(--btnInk)}
+.btn.p:hover{transform:translateY(-3px);box-shadow:0 12px 30px -10px var(--g1)}
+.btn.t{background:none;color:var(--ink);padding:.7rem .6rem}
+.btn.t:hover{color:var(--g2)}
+#top{display:grid;grid-template-columns:1.15fr 1fr;gap:1rem;align-items:center;min-height:calc(100vh - 4rem);padding:2rem 0 3rem}
+h1{font-size:clamp(3rem,10vw,5.6rem);font-weight:800}
+.role{font-family:Syne,sans-serif;font-weight:700;font-size:clamp(1.3rem,3.6vw,2rem);margin:1.2rem 0 .8rem;min-height:1.3em}
+.caret{display:inline-block;width:3px;height:1em;background:var(--g2);margin-left:4px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tag{color:var(--mute);margin-bottom:1.8rem}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+#stack{width:100%;height:min(520px,60vh);position:relative}
+#stack canvas{width:100%;height:100%;display:block}
+.band{overflow:hidden;border-block:1px solid var(--line);padding:1rem 0;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(6px);position:relative;z-index:1}
+.track{display:flex;gap:2.4rem;width:max-content;animation:slide 28s linear infinite}
+.track span{font-family:Syne,sans-serif;font-weight:700;font-size:1.15rem;white-space:nowrap;color:var(--mute)}
+.track span::after{content:"+";color:var(--g2);margin-left:2.4rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+section.s{padding:5rem 0}
+.about{display:grid;grid-template-columns:1fr 2fr;gap:2rem}
+.about p{color:var(--mute);font-size:1.1rem}
+.sec-lead{color:var(--mute);margin:.6rem 0 2rem;max-width:52ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.4rem;backdrop-filter:blur(10px);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--g1)}
+.card .k{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--g2);margin-bottom:.6rem}
+.card.hot{border-color:var(--g1);box-shadow:0 0 36px -14px var(--g1)}
+.card p{color:var(--mute);margin-top:.5rem;font-size:1rem}
+.card a.v{display:inline-block;margin-top:.8rem;color:var(--g2);font-weight:600}
+.proj{display:grid;grid-template-columns:2fr 1fr;gap:1rem}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.15rem .8rem;font-size:.9rem;margin:.9rem .4rem 0 0;color:var(--mute)}
+.soon{display:grid;place-items:center;text-align:center;border:1.5px dashed var(--line);border-radius:18px;padding:1.4rem;color:var(--mute);min-height:150px}
+.soon b{display:block;font-size:2rem;color:var(--g2);line-height:1}
+#contact{text-align:center}
+#contact h2{font-size:clamp(2.2rem,7vw,4rem)}
+#contact p.sec-lead{margin:1rem auto 2rem}
+#contact .cta{justify-content:center}
+footer{padding:2rem 0 5.5rem;color:var(--mute);font-size:.95rem;text-align:center}
+footer a{color:var(--g2)}
+.rv{opacity:1}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s;transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+/* chat */
+#chatBtn{position:fixed;right:1rem;bottom:calc(env(safe-area-inset-bottom,0px) + 1rem);z-index:50;display:none}
+#chatBtn.show{display:inline-flex}
+#chat{position:fixed;right:1rem;bottom:calc(env(safe-area-inset-bottom,0px) + 4.8rem);width:min(380px,calc(100vw - 2rem));height:min(520px,calc(100vh - 8rem));z-index:55;display:none;flex-direction:column;background:color-mix(in srgb,var(--bg) 92%,var(--g1));border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6);overflow:hidden}
+#chat.open{display:flex}
+#chat header{padding:.9rem 1.1rem;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-start;gap:.5rem}
+#chat header b{font-family:Syne,sans-serif;display:block}
+#chat header small{color:var(--mute)}
+#chat header button{background:none;border:0;color:var(--ink);font-size:1.3rem;cursor:pointer;min-width:44px;min-height:44px}
+#msgs{flex:1;overflow-y:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem}
+.m{max-width:88%;padding:.65rem .9rem;border-radius:14px;font-size:.98rem;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.m.a{background:var(--card);border:1px solid var(--line);align-self:flex-start}
+.m.u{background:linear-gradient(90deg,var(--g1),var(--g2));color:var(--btnInk);align-self:flex-end;font-weight:500}
+#chips{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .6rem}
+#chips button{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.4rem .8rem;font:500 .88rem "Instrument Sans",sans-serif;cursor:pointer;min-height:36px}
+#chips button:hover{border-color:var(--g2)}
+#form{display:flex;gap:.5rem;padding:.8rem 1rem 1rem}
+#q{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.7rem 1rem;font:1rem "Instrument Sans",sans-serif;min-height:46px}
+#q:focus{outline:2px solid var(--g2)}
+@media (max-width:760px){#top{grid-template-columns:1fr;min-height:0;padding-top:1rem}#stack{height:300px;order:-1}.about,.proj{grid-template-columns:1fr}.logo b{display:none}.nav ul{gap:.9rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{animation:none}.caret{animation:none}.js .rv{opacity:1;transform:none}.btn,.card{transition:none}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">M<b>.</b> ALI <b>ABBAS</b></a>
+    <nav aria-label="Main"><ul>
+      <li><a class="l" href="#about">About</a></li>
+      <li><a class="l" href="#skills">Skills</a></li>
+      <li><a class="l" href="#roadmap">Roadmap</a></li>
+      <li><a class="l" href="#projects">Projects</a></li>
+    </ul></nav>
+  </div>
+</header>
+<div class="band" id="skills" aria-label="Skills"><div class="track" id="track"></div></div>
+
+<main>
+  <div class="wrap" id="top">
+    <div>
+      <h1 aria-label="M. Ali Abbas">M. Ali <span class="grad">Abbas</span></h1>
+      <p class="role" aria-live="off"><span id="role">I’m an automation builder</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="tag">BSAI @ UMT | Building Smart AI &amp; ML Solutions</p>
+      <div class="cta">
+        <button class="btn p" id="heroChat" type="button">Ask my AI assistant</button>
+        <a class="btn t" href="#projects">See my work</a>
+      </div>
+    </div>
+    <div id="stack" aria-hidden="true"></div>
+  </div>
+
+  <section class="s" id="about"><div class="wrap about">
+    <h2 class="rv">About me</h2>
+    <div class="rv" style="--d:.1s">
+      <p>I’m M. Ali Abbas, a BS Artificial Intelligence student at the University of Management and Technology (UMT) in Lahore, currently in my 1st semester. I’m passionate about artificial intelligence and machine learning, and I’m building my foundation in programming and problem-solving.</p>
+      <p style="margin-top:1rem">I enjoy exploring how AI agents and automation can solve real-world problems. My goal is to become an AI/ML engineer.</p>
+    </div>
+  </div></section>
+
+  <section class="s" id="roadmap"><div class="wrap">
+    <h2 class="rv">Roadmap</h2>
+    <p class="sec-lead rv" style="--d:.05s">Where I’ve been, what I’m on now, and where I’m headed.</p>
+    <div class="cards">
+      <div class="card rv"><span class="k">Done</span><h3>Google AI Fundamentals</h3><p>Completed on Coursera, Dec 17, 2026.</p><a class="v" href="https://coursera.org/verify/7W801YG5W12L" target="_blank" rel="noopener noreferrer">Verify certificate</a></div>
+      <div class="card rv" style="--d:.1s"><span class="k">Now</span><h3>Strong foundations</h3><p>DSA in Python, JavaScript and my BSAI coursework.</p></div>
+      <div class="card rv" style="--d:.2s"><span class="k">Next</span><h3>Machine learning</h3><p>Going deeper into ML and building real AI projects.</p></div>
+      <div class="card hot rv" style="--d:.3s"><span class="k">Goal</span><h3>AI/ML engineer</h3><p>Building smart, useful solutions.</p></div>
+    </div>
+  </div></section>
+
+  <section class="s" id="projects"><div class="wrap">
+    <h2 class="rv">Projects</h2>
+    <p class="sec-lead rv" style="--d:.05s">Small, real things I’ve built.</p>
+    <div class="proj">
+      <div class="card hot rv"><span class="k">Featured project</span><h3>AI assistant for this portfolio</h3><p>A chat assistant that answers visitors’ questions about my studies, skills and goals, and shares my email with anyone who wants to get in touch.</p><span class="pill">JavaScript</span><span class="pill">Claude</span></div>
+      <div class="soon rv" style="--d:.1s"><div><b>+</b>Next project coming soon</div></div>
+    </div>
+  </div></section>
+
+  <section class="s" id="contact"><div class="wrap">
+    <h2 class="rv">Let’s build something <span class="grad">smart together.</span></h2>
+    <p class="sec-lead rv" style="--d:.1s">I’m always up for learning, collaborating and growing in AI. Have a question or an idea? Say hello to my AI assistant, or email me directly.</p>
+    <div class="cta rv" style="--d:.2s">
+      <button class="btn p" id="contactChat" type="button">Chat with Ali’s AI</button>
+      <a class="btn t" href="mailto:aliakashabbas@gmail.com">aliakashabbas@gmail.com</a>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">© 2026 M. Ali Abbas · <a href="mailto:aliakashabbas@gmail.com">aliakashabbas@gmail.com</a></div></footer>
+
+<button class="btn p" id="chatBtn" type="button" aria-expanded="false" aria-controls="chat">Chat with Ali’s AI</button>
+<section id="chat" role="dialog" aria-label="Ali’s AI assistant">
+  <header><div><b>Ali’s AI assistant</b><small>Ask about his skills, studies and goals</small></div><button id="chatX" type="button" aria-label="Close chat">×</button></header>
+  <div id="msgs" aria-live="polite"></div>
+  <div id="chips"></div>
+  <form id="form" autocomplete="off"><input id="q" type="text" placeholder="Type your question" aria-label="Type your question"><button class="btn p" type="submit">Send</button></form>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var EMAIL='aliakashabbas@gmail.com';
+
+  // Skills ticker
+  var skills=['Python','Machine Learning','Deep Learning','Chatbots','DSA','JavaScript','AI Agents','C++','React','n8n','Excel','Ruby'];
+  var tr=document.getElementById('track');
+  skills.concat(skills).forEach(function(s){var e=document.createElement('span');e.textContent=s;tr.appendChild(e);});
+
+  // Typing headline
+  var role=document.getElementById('role');
+  if(!reduce){
+    var words=['I’m an automation builder','I’m an aspiring AI/ML engineer','I’m a BSAI student at UMT'],w=0,c=0,dir=1;
+    (function tick(){
+      var s=words[w]; c+=dir; role.textContent=s.slice(0,c);
+      var d=dir>0?70:32;
+      if(dir>0&&c===s.length){dir=-1;d=1700;}
+      else if(dir<0&&c===0){dir=1;w=(w+1)%words.length;d=350;}
+      setTimeout(tick,d);
+    })();
+  }
+
+  // Reveal on scroll
+  var rv=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+    rv.forEach(function(el){io.observe(el);});
+  } else rv.forEach(function(el){el.classList.add('in');});
+
+  // Starfield with constellation lines
+  var sc=document.getElementById('stars'),cx=sc.getContext('2d'),W=0,H=0,st=[],rgb='255,236,215',px=0,py=0;
+  function size(){
+    W=sc.width=innerWidth;H=sc.height=innerHeight;
+    rgb=getComputedStyle(document.documentElement).getPropertyValue('--star').trim()||rgb;
+    var n=Math.min(110,Math.round(W*H/15000)); st=[];
+    for(var i=0;i<n;i++)st.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.12,vy:(Math.random()-.5)*.12,r:Math.random()*1.4+.4,p:Math.random()*6.3});
+  }
+  addEventListener('resize',size); size();
+  addEventListener('pointermove',function(e){px=(e.clientX/innerWidth-.5);py=(e.clientY/innerHeight-.5);});
+  var T=0;
+  (function loop(){
+    T+=reduce?.002:.01; cx.clearRect(0,0,W,H);
+    for(var i=0;i<st.length;i++){
+      var a=st[i]; if(!reduce){a.x+=a.vx;a.y+=a.vy; if(a.x<0)a.x=W;if(a.x>W)a.x=0;if(a.y<0)a.y=H;if(a.y>H)a.y=0;}
+      var ox=a.x+px*a.r*14, oy=a.y+py*a.r*14;
+      a.ox=ox;a.oy=oy;
+      cx.fillStyle='rgba('+rgb+','+(.45+.4*Math.sin(T*3+a.p))+')';
+      cx.beginPath();cx.arc(ox,oy,a.r,0,6.3);cx.fill();
+      for(var j=i+1;j<st.length;j++){
+        var b=st[j]; if(b.ox===undefined)continue;
+        var dx=ox-b.ox,dy=oy-b.oy,d=dx*dx+dy*dy;
+        if(d<12000){cx.strokeStyle='rgba('+rgb+','+(.16*(1-d/12000))+')';cx.beginPath();cx.moveTo(ox,oy);cx.lineTo(b.ox,b.oy);cx.stroke();}
+      }
+    }
+    requestAnimationFrame(loop);
+  })();
+
+  // 3D stacked layers
+  try{
+    var box=document.getElementById('stack');
+    var R=new THREE.WebGLRenderer({antialias:true,alpha:true}); R.setPixelRatio(Math.min(devicePixelRatio,2));
+    box.appendChild(R.domElement);
+    var S=new THREE.Scene(), C=new THREE.PerspectiveCamera(35,1,.1,100); C.position.set(0,3.2,10); C.lookAt(0,0,0);
+    S.add(new THREE.AmbientLight(0xffffff,.75));
+    var dl=new THREE.DirectionalLight(0xffffff,.9); dl.position.set(4,8,6); S.add(dl);
+    var wl=new THREE.PointLight(0xff7a45,1.6,30); wl.position.set(-4,-2,4); S.add(wl);
+    function slab(col){
+      var s=new THREE.Shape(),w=1.7,r=.4;
+      s.moveTo(-w+r,-w);s.lineTo(w-r,-w);s.quadraticCurveTo(w,-w,w,-w+r);s.lineTo(w,w-r);s.quadraticCurveTo(w,w,w-r,w);
+      s.lineTo(-w+r,w);s.quadraticCurveTo(-w,w,-w,w-r);s.lineTo(-w,-w+r);s.quadraticCurveTo(-w,-w,-w+r,-w);
+      var g=new THREE.ExtrudeGeometry(s,{depth:.2,bevelEnabled:true,bevelThickness:.06,bevelSize:.06,bevelSegments:3});
+      g.rotateX(-Math.PI/2);
+      return new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:col,roughness:.4,metalness:.12}));
+    }
+    var cols=[0xfff0d2,0xffc24d,0xff8a3d,0xff4f6d,0xd6336c], layers=[], grp=new THREE.Group(); S.add(grp);
+    cols.forEach(function(col,i){var m=slab(col); m.userData.y=(2-i)*.62; m.userData.p=i*.7; grp.add(m); layers.push(m);});
+    grp.rotation.y=Math.PI/4;
+    var mx=0,my=0,t=0;
+    addEventListener('pointermove',function(e){mx=(e.clientX/innerWidth-.5)*2;my=(e.clientY/innerHeight-.5)*2;});
+    function fit(){var w=box.clientWidth,h=box.clientHeight||300;R.setSize(w,h);C.aspect=w/h;C.updateProjectionMatrix();}
+    addEventListener('resize',fit); fit();
+    (function frame(){
+      t+=reduce?.003:.012;
+      grp.rotation.y+=((Math.PI/4+Math.sin(t*.5)*.35+mx*.5)-grp.rotation.y)*.05;
+      grp.rotation.x+=((my*.18)-grp.rotation.x)*.05;
+      layers.forEach(function(m){var open=1+Math.sin(t*.8)*.12; m.position.y=m.userData.y*open+Math.sin(t+m.userData.p)*.07;});
+      R.render(S,C); requestAnimationFrame(frame);
+    })();
+  }catch(err){document.getElementById('stack').style.display='none';}
+
+  // Chat assistant
+  var FACTS='Name: M. Ali Abbas. Studies: BS Artificial Intelligence at the University of Management and Technology (UMT), Lahore, currently in his 1st semester. Goal: become an AI/ML engineer. Currently learning: Machine Learning, JavaScript, and Data Structures and Algorithms in Python. Completed: Google AI Fundamentals on Coursera (Dec 17, 2026), verify at https://coursera.org/verify/7W801YG5W12L. Skills and tools: Python, C++, JavaScript, React, n8n, Excel, Ruby. Interests: AI agents, automation, app development, machine learning. Project: this AI assistant for his portfolio. Contact email: '+EMAIL+'.';
+  var chat=document.getElementById('chat'), msgs=document.getElementById('msgs'), chips=document.getElementById('chips'), q=document.getElementById('q'), form=document.getElementById('form'), btn=document.getElementById('chatBtn');
+  var hist=[], sampleP=null, busy=false;
+  function add(cls,txt){var d=document.createElement('div');d.className='m '+cls;d.textContent=txt;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;}
+  function openChat(o){
+    chat.classList.toggle('open',o); btn.setAttribute('aria-expanded',o); btn.classList.toggle('show',o||scrollY>innerHeight*.6);
+    if(o){ if(!msgs.children.length){add('a','Hi! I’m Ali’s AI assistant. Ask me about his studies, skills or goals.');
+        ['What does Ali study?','What is he learning?','What are his goals?','How can I contact him?'].forEach(function(s){var b=document.createElement('button');b.type='button';b.textContent=s;b.onclick=function(){ask(s);};chips.appendChild(b);});}
+      if(!sampleP&&window.claude&&claude.use){sampleP=Promise.race([claude.use('sample'),new Promise(function(r){setTimeout(function(){r(null);},5000);})]).catch(function(){return null;});}
+      setTimeout(function(){q.focus();},50);}
+  }
+  btn.onclick=function(){openChat(!chat.classList.contains('open'));};
+  addEventListener('scroll',function(){btn.classList.toggle('show',chat.classList.contains('open')||scrollY>innerHeight*.6);},{passive:true});
+  document.getElementById('chatX').onclick=function(){openChat(false);btn.focus();};
+  document.getElementById('heroChat').onclick=function(){openChat(true);};
+  document.getElementById('contactChat').onclick=function(){openChat(true);};
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&chat.classList.contains('open'))openChat(false);});
+
+  function local(s){
+    s=s.toLowerCase();
+    if(/contact|email|mail|reach|hire|connect|touch/.test(s))return 'You can email Ali at '+EMAIL+'.';
+    if(/certif|google|coursera/.test(s))return 'Ali completed Google AI Fundamentals on Coursera on Dec 17, 2026. It can be verified at https://coursera.org/verify/7W801YG5W12L.';
+    if(/learn|studying now|currently/.test(s))return 'Ali is currently learning Machine Learning, JavaScript, and Data Structures and Algorithms in Python.';
+    if(/goal|future|want|become|plan/.test(s))return 'Ali’s goal is to become an AI/ML engineer and build smart, useful solutions.';
+    if(/skill|tool|language|know|tech/.test(s))return 'Ali works with Python, C++, JavaScript, React, n8n, Excel and Ruby, and is focused on AI agents and automation.';
+    if(/project|built|build/.test(s))return 'Ali’s featured project is this AI assistant for his portfolio. More projects are coming soon.';
+    if(/study|studies|degree|university|umt|semester|who|about/.test(s))return 'Ali is a BS Artificial Intelligence student at UMT, Lahore, currently in his 1st semester.';
+    return 'I can tell you about Ali’s studies, skills, goals and certificate, or share his email. What would you like to know?';
+  }
+  async function ask(text){
+    text=text.trim(); if(!text||busy)return; busy=true; chips.style.display='none'; q.value='';
+    add('u',text); var bub=add('a','…'); hist.push('Visitor: '+text);
+    var out=null;
+    try{
+      var sample=sampleP?await sampleP:null;
+      if(sample){
+        var prompt='You are the assistant on the portfolio website of M. Ali Abbas. Answer only about Ali using these facts, in 1 to 3 short, friendly sentences, in the language the visitor writes in. If the answer is not in the facts, say you are not sure and offer his email. Share his email only if the visitor wants to contact him or asks for it. Never invent details.\n\nFACTS: '+FACTS+'\n\nConversation so far:\n'+hist.slice(-8).join('\n')+'\n\nReply as the assistant to the visitor’s last message.';
+        var r=await sample(prompt,{cache:false,onText:function(o){if(o&&o.text)bub.textContent=o.text;}});
+        out=(r&&r.text)||null;
+      }
+    }catch(e){out=null;}
+    if(!out)out=local(text);
+    bub.textContent=out; hist.push('Assistant: '+out); msgs.scrollTop=msgs.scrollHeight; busy=false;
+  }
+  form.addEventListener('submit',function(e){e.preventDefault();ask(q.value);});
+})();
+</script>
+</body>
+</html>
